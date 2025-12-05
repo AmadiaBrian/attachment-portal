@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div>
+    <h1>welcome to this page</h1>
+    <button>subscribe</button>
+    <script>
+        document.querySelector('button').addEventListener('click', () => {
+            alert('You have been subscribed to our newsletter');
+        });
+    </script>
+    <STYle>
+        button{
+            color: red;
+            border-radius: 20px;
+        }
+    </STYle>
+    <form action="login_regigister.php" method="post">
+        <input type="email" name="email" placeholder="email" required>
+        <input type="password" name="password" placeholder="password" required>
+        <button type="submit">login</button>
+
+
+
+
+    </form>
+</div>
+    <div>
+<h1>Regigister</h1>
+<form action="login_register.php">
+<input type="text" name="name" placeholder="name" required>
+<input type="email" name="email" placeholder="email" required>
+<input type="password" name="password" placeholder="password" required>
+<input type="text" name="phone" placeholder="phone" required>
+<button type="submit">Regigister</button>
+
+
+</form>
+
+
+
+
+
+    </div>
+    
+</body>
+</html>

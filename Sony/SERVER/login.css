@@ -1,0 +1,172 @@
+/* Reset and Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #5a8d89, #242c4b);
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 10px;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    max-width: 500px; /* Controls the maximum width of the form */
+    box-sizing: border-box;
+}
+
+/* Form Box Styles */
+.form-box {
+    width: 100%;
+    max-width: 450px;
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+    display: none; /* Hidden by default */
+}
+
+.form-box.active {
+    display: block;
+}
+
+/* Form Heading */
+h2 {
+    font-size: 24px;
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* Input Styles */
+input,
+select,
+button {
+    width: 100%;
+    padding: 14px;
+    background: #eee;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+button {
+    background: #5d6e96;
+    color: white;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+button:hover {
+    background: #6884d3;
+}
+
+/* Error Message */
+.error-message {
+    padding: 12px;
+    background: #f8d7da;
+    border-radius: 6px;
+    font-size: 16px;
+    color: #a42834;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+/* Form Links */
+p {
+    text-align: center;
+    font-size: 14px;
+}
+
+p a {
+    color: #7494ec;
+    text-decoration: none;
+}
+
+p a:hover {
+    text-decoration: underline;
+}
+
+/* Media Queries for Responsiveness */
+
+/* Mobile Devices */
+@media (max-width: 480px) {
+    h2 {
+        font-size: 22px;
+    }
+
+    input,
+    select,
+    button {
+        padding: 12px;
+        font-size: 14px;
+    }
+
+    .container {
+        max-width: 100%;
+        padding: 20px;
+    }
+}
+
+/* Tablet Devices */
+@media (min-width: 481px) and (max-width: 768px) {
+    .container {
+        max-width: 80%;
+    }
+
+    h2 {
+        font-size: 26px;
+    }
+
+    input,
+    select,
+    button {
+        font-size: 15px;
+        padding: 14px;
+    }
+}
+
+/* Desktop Devices */
+@media (min-width: 769px) {
+    .container {
+        max-width: 60%;
+    }
+
+    h2 {
+        font-size: 28px;
+    }
+
+    input,
+    select,
+    button {
+        font-size: 16px;
+        padding: 16px;
+    }
+}
+.forgot-password-link {
+    color: #153B50;
+    text-decoration: underline;
+    cursor: pointer;
+    font-size: 0.9rem;
+    display: inline-block;
+    margin: 10px 0 15px 0;
+}
+
+.forgot-password-link:hover {
+    color: #ffb400;
+}

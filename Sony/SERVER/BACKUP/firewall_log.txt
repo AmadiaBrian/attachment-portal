@@ -1,0 +1,11 @@
+[2025-08-07 17:35:50] Blocked keyword 'script' from IP ::1 on URI /sony/index
+[2025-08-07 17:38:49] Blocked keyword 'script' from IP ::1 on URI /sony/index
+[2025-08-07 17:50:20] Blocked keyword 'script' from IP ::1 on URI /sony/index
+[2025-08-07 17:50:36] Blocked keyword 'script' from IP ::1 on URI /sony/
+[2025-08-07 18:04:55] Blocked keyword 'script' from IP ::1 on URI /sony/index
+[2025-08-07 18:04:58] Blocked keyword 'script' from IP ::1 on URI /sony/index
+[2025-08-07 18:04:59] Blocked keyword 'script' from IP ::1 on URI /sony/index
+[2025-08-08 16:06:39] Blocked 'script' from ::1 on /sony/
+[2025-08-08 16:11:31] Blocked 'script' from ::1 on /sony/
+[2025-08-08 16:42:44] Blocked 'script' from ::1 on /sony/
+[2025-08-08 16:42:48] Blocked 'script' from ::1 on /sony/

@@ -1,0 +1,816 @@
+=============================
+Date & Time: 2025-08-13 19:25:38
+IP Address: 105.160.102.143
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+Request URL: /sony/index
+Referrer: http://localhost/sony/admin_dashboard
+Browser Language: en-US,en;q=0.9
+Location Source: IP
+Location: Nairobi, Nairobi County, Kenya
+Google Maps: https://www.google.com/maps?q=-1.2841,36.8155
+=============================
+
+=============================
+Date & Time: 2025-08-13 19:26:55
+IP Address: ::1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+Request URL: /sony/index?lat=-1.2812288&lon=36.8214016
+Referrer: http://localhost/sony/index
+Browser Language: en-US,en;q=0.9
+Location Source: IP
+Location: Unknown
+Google Maps: https://www.google.com/maps?q=,
+=============================
+
+=============================
+Date & Time: 2025-08-14 13:08:37
+IP Address: ::1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+Request URL: /sony/
+Referrer: Direct Visit
+Browser Language: en-US,en;q=0.9
+Location Source: IP
+Location: Unknown
+Google Maps: https://www.google.com/maps?q=,
+=============================
+
+=============================
+Date & Time: 2025-08-14 16:03:35
+IP Address: 105.161.115.156
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+Request URL: /sony/?lat=-1.277952&lon=36.8181248
+Referrer: http://localhost/sony/
+Browser Language: en-US,en;q=0.9
+Location Source: GPS
+Location: GPS Coordinates
+Google Maps: https://www.google.com/maps?q=-1.277952,36.8181248
+=============================
+
+=============================
+Date & Time: 2025-08-14 17:02:18
+IP Address: 105.161.115.156
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+Request URL: /sony/?lat=-1.277952&lon=36.8181248
+Referrer: http://localhost/sony/
+Browser Language: en-US,en;q=0.9
+Location Source: GPS
+Location: GPS Coordinates
+Google Maps: https://www.google.com/maps?q=-1.277952,36.8181248
+=============================
+
+=============================
+Date & Time: 2025-08-14 17:23:05
+IP Address: 105.161.115.156
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+Request URL: /sony/?lat=-1.277952&lon=36.8181248
+Referrer: http://localhost/sony/
+Browser Language: en-US,en;q=0.9
+Location Source: GPS
+Location: GPS Coordinates
+Google Maps: https://www.google.com/maps?q=-1.277952,36.8181248
+=============================
+
+=============================
+Date & Time: 2025-08-14 17:23:09
+IP Address: 105.161.115.156
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+Request URL: /sony/?lat=-1.277952&lon=36.8181248
+Referrer: http://localhost/sony/?lat=-1.277952&lon=36.8181248
+Browser Language: en-US,en;q=0.9
+Location Source: GPS
+Location: GPS Coordinates
+Google Maps: https://www.google.com/maps?q=-1.277952,36.8181248
+=============================
+
+=============================
+Date & Time: 2025-08-14 17:23:47
+IP Address: 105.161.115.156
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+Request URL: /sony/
+Referrer: Direct Visit
+Browser Language: en-US,en;q=0.9
+Location Source: IP
+Location: Nairobi, Nairobi County, Kenya
+Google Maps: https://www.google.com/maps?q=-1.2841,36.8155
+=============================
+
+=============================
+Date & Time: 2025-08-14 17:23:50
+IP Address: 105.161.115.156
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+Request URL: /sony/?lat=-1.277952&lon=36.8181248
+Referrer: http://localhost/sony/
+Browser Language: en-US,en;q=0.9
+Location Source: GPS
+Location: GPS Coordinates
+Google Maps: https://www.google.com/maps?q=-1.277952,36.8181248
+=============================
+
+=============================
+Date & Time: 2025-08-15 14:08:10
+IP Address: 105.160.32.158
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+Request URL: /sony/
+Referrer: Direct Visit
+Browser Language: en-US,en;q=0.9
+Location Source: IP
+Location: Nairobi, Nairobi County, Kenya
+Google Maps: https://www.google.com/maps?q=-1.2841,36.8155
+=============================
+
+=============================
+Date & Time: 2025-08-15 14:08:20
+IP Address: 105.160.32.158
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+Request URL: /sony/?lat=-1.277952&lon=36.8214016
+Referrer: http://localhost/sony/
+Browser Language: en-US,en;q=0.9
+Location Source: GPS
+Location: GPS Coordinates
+Google Maps: https://www.google.com/maps?q=-1.277952,36.8214016
+=============================
+
+=============================
+Date & Time: 2025-08-15 14:08:21
+IP Address: 105.160.32.158
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+Request URL: /sony/?lat=-1.277952&lon=36.8214016
+Referrer: http://localhost/sony/
+Browser Language: en-US,en;q=0.9
+Location Source: GPS
+Location: GPS Coordinates
+Google Maps: https://www.google.com/maps?q=-1.277952,36.8214016
+=============================
+
+=============================
+Date & Time: 2025-08-15 15:12:59
+IP Address: 105.160.32.158
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+Request URL: /sony/
+Referrer: Direct Visit
+Browser Language: en-US,en;q=0.9
+Location Source: IP
+Location: Nairobi, Nairobi County, Kenya
+Google Maps: https://www.google.com/maps?q=-1.2841,36.8155
+=============================
+
+=============================
+Date & Time: 2025-08-15 15:13:07
+IP Address: 105.160.32.158
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+Request URL: /sony/?lat=-1.277952&lon=36.8214016
+Referrer: http://localhost/sony/
+Browser Language: en-US,en;q=0.9
+Location Source: GPS
+Location: GPS Coordinates
+Google Maps: https://www.google.com/maps?q=-1.277952,36.8214016
+=============================
+
+=============================
+Date & Time: 2025-08-15 15:13:07
+IP Address: 105.160.32.158
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+Request URL: /sony/?lat=-1.277952&lon=36.8214016
+Referrer: http://localhost/sony/
+Browser Language: en-US,en;q=0.9
+Location Source: GPS
+Location: GPS Coordinates
+Google Maps: https://www.google.com/maps?q=-1.277952,36.8214016
+=============================
+
+=============================
+Date & Time: 2025-08-15 15:16:30
+IP Address: 105.160.32.158
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+Request URL: /sony/?lat=-1.277952&lon=36.8214016
+Referrer: http://localhost/sony/
+Browser Language: en-US,en;q=0.9
+Location Source: GPS
+Location: GPS Coordinates
+Google Maps: https://www.google.com/maps?q=-1.277952,36.8214016
+=============================
+
+=============================
+Date & Time: 2025-08-15 15:16:30
+IP Address: 105.160.32.158
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+Request URL: /sony/?lat=-1.277952&lon=36.8214016
+Referrer: http://localhost/sony/
+Browser Language: en-US,en;q=0.9
+Location Source: GPS
+Location: GPS Coordinates
+Google Maps: https://www.google.com/maps?q=-1.277952,36.8214016
+=============================
+
+=============================
+Date & Time: 2025-08-15 15:16:32
+IP Address: 105.160.32.158
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+Request URL: /sony/?lat=-1.277952&lon=36.8214016
+Referrer: http://localhost/sony/
+Browser Language: en-US,en;q=0.9
+Location Source: GPS
+Location: GPS Coordinates
+Google Maps: https://www.google.com/maps?q=-1.277952,36.8214016
+=============================
+
+=============================
+Date & Time: 2025-08-15 15:16:53
+IP Address: 105.160.32.158
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+Request URL: /sony/
+Referrer: Direct Visit
+Browser Language: en-US,en;q=0.9
+Location Source: IP
+Location: Nairobi, Nairobi County, Kenya
+Google Maps: https://www.google.com/maps?q=-1.2841,36.8155
+=============================
+
+=============================
+Date & Time: 2025-08-15 15:16:56
+IP Address: 105.160.32.158
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+Request URL: /sony/?lat=-1.277952&lon=36.8214016
+Referrer: http://localhost/sony/
+Browser Language: en-US,en;q=0.9
+Location Source: GPS
+Location: GPS Coordinates
+Google Maps: https://www.google.com/maps?q=-1.277952,36.8214016
+=============================
+
+=============================
+Date & Time: 2025-08-15 15:19:32
+IP Address: 105.160.32.158
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+Request URL: /sony/?lat=-1.277952&lon=36.8214016
+Referrer: http://localhost/sony/
+Browser Language: en-US,en;q=0.9
+Location Source: GPS
+Location: GPS Coordinates
+Google Maps: https://www.google.com/maps?q=-1.277952,36.8214016
+=============================
+
+=============================
+Date & Time: 2025-08-15 15:19:36
+IP Address: 105.160.32.158
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+Request URL: /sony/?lat=-1.277952&lon=36.8214016
+Referrer: http://localhost/sony/
+Browser Language: en-US,en;q=0.9
+Location Source: GPS
+Location: GPS Coordinates
+Google Maps: https://www.google.com/maps?q=-1.277952,36.8214016
+=============================
+
+=============================
+Date & Time: 2025-08-15 16:46:52
+IP Address: 105.161.14.239
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+Request URL: /sony/?lat=-1.277952&lon=36.8214016
+Referrer: http://localhost/sony/
+Browser Language: en-US,en;q=0.9
+Location Source: GPS
+Location: GPS Coordinates
+Google Maps: https://www.google.com/maps?q=-1.277952,36.8214016
+=============================
+
+=============================
+Date & Time: 2025-08-15 16:46:54
+IP Address: 105.161.14.239
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+Request URL: /sony/?lat=-1.277952&lon=36.8214016
+Referrer: http://localhost/sony/
+Browser Language: en-US,en;q=0.9
+Location Source: GPS
+Location: GPS Coordinates
+Google Maps: https://www.google.com/maps?q=-1.277952,36.8214016
+=============================
+
+=============================
+Date & Time: 2025-08-16 14:23:19
+IP Address: 105.160.52.66
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+Request URL: /sony/
+Referrer: Direct Visit
+Browser Language: en-US,en;q=0.9
+Location Source: IP
+Location: Nairobi, Nairobi County, Kenya
+Google Maps: https://www.google.com/maps?q=-1.2841,36.8155
+=============================
+
+=============================
+Date & Time: 2025-08-16 14:23:29
+IP Address: 105.160.52.66
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+Request URL: /sony/?lat=-1.2812288&lon=36.8279552
+Referrer: http://localhost/sony/
+Browser Language: en-US,en;q=0.9
+Location Source: GPS
+Location: GPS Coordinates
+Google Maps: https://www.google.com/maps?q=-1.2812288,36.8279552
+=============================
+
+=============================
+Date & Time: 2025-08-16 14:23:32
+IP Address: 105.160.52.66
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+Request URL: /sony/?lat=-1.2812288&lon=36.8279552
+Referrer: http://localhost/sony/
+Browser Language: en-US,en;q=0.9
+Location Source: GPS
+Location: GPS Coordinates
+Google Maps: https://www.google.com/maps?q=-1.2812288,36.8279552
+=============================
+
+=============================
+Date & Time: 2025-08-16 14:23:37
+IP Address: 105.160.52.66
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+Request URL: /sony/?lat=-1.2812288&lon=36.8279552
+Referrer: http://localhost/sony/?lat=-1.2812288&lon=36.8279552
+Browser Language: en-US,en;q=0.9
+Location Source: GPS
+Location: GPS Coordinates
+Google Maps: https://www.google.com/maps?q=-1.2812288,36.8279552
+=============================
+
+=============================
+Date & Time: 2025-08-16 14:23:44
+IP Address: 105.160.52.66
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+Request URL: /sony/?lat=-1.2812288&lon=36.8279552
+Referrer: http://localhost/sony/
+Browser Language: en-US,en;q=0.9
+Location Source: GPS
+Location: GPS Coordinates
+Google Maps: https://www.google.com/maps?q=-1.2812288,36.8279552
+=============================
+
+=============================
+Date & Time: 2025-08-16 14:27:00
+IP Address: 105.160.52.66
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+Request URL: /sony/?lat=-1.2812288&lon=36.8279552
+Referrer: http://localhost/sony/
+Browser Language: en-US,en;q=0.9
+Location Source: GPS
+Location: GPS Coordinates
+Google Maps: https://www.google.com/maps?q=-1.2812288,36.8279552
+=============================
+
+=============================
+Date & Time: 2025-08-16 14:27:04
+IP Address: 105.160.52.66
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+Request URL: /sony/?lat=-1.2812288&lon=36.8279552
+Referrer: http://localhost/sony/?lat=-1.2812288&lon=36.8279552
+Browser Language: en-US,en;q=0.9
+Location Source: GPS
+Location: GPS Coordinates
+Google Maps: https://www.google.com/maps?q=-1.2812288,36.8279552
+=============================
+
+=============================
+Date & Time: 2025-08-16 15:54:34
+IP Address: 105.160.84.184
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+Request URL: /sony/index
+Referrer: http://localhost/sony/admin_dashboard
+Browser Language: en-US,en;q=0.9
+Location Source: IP
+Location: Nairobi, Nairobi County, Kenya
+Google Maps: https://www.google.com/maps?q=-1.2841,36.8155
+=============================
+
+=============================
+Date & Time: 2025-08-16 15:54:37
+IP Address: 105.160.84.184
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+Request URL: /sony/index?lat=-1.2812288&lon=36.8279552
+Referrer: http://localhost/sony/index
+Browser Language: en-US,en;q=0.9
+Location Source: GPS
+Location: GPS Coordinates
+Google Maps: https://www.google.com/maps?q=-1.2812288,36.8279552
+=============================
+
+=============================
+Date & Time: 2025-08-16 15:54:41
+IP Address: 105.160.84.184
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+Request URL: /sony/index?lat=-1.2812288&lon=36.8279552
+Referrer: http://localhost/sony/index
+Browser Language: en-US,en;q=0.9
+Location Source: GPS
+Location: GPS Coordinates
+Google Maps: https://www.google.com/maps?q=-1.2812288,36.8279552
+=============================
+
+=============================
+Date & Time: 2025-08-16 15:54:44
+IP Address: 105.160.84.184
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+Request URL: /sony/index?lat=-1.2812288&lon=36.8279552
+Referrer: http://localhost/sony/index?lat=-1.2812288&lon=36.8279552
+Browser Language: en-US,en;q=0.9
+Location Source: GPS
+Location: GPS Coordinates
+Google Maps: https://www.google.com/maps?q=-1.2812288,36.8279552
+=============================
+
+=============================
+Date & Time: 2025-08-16 16:49:22
+IP Address: ::1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+Request URL: /sony/
+Referrer: Direct Visit
+Browser Language: en-US,en;q=0.9
+Location Source: IP
+Location: Unknown
+Google Maps: https://www.google.com/maps?q=,
+=============================
+
+=============================
+Date & Time: 2025-08-16 16:53:40
+IP Address: ::1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+Request URL: /sony/
+Referrer: Direct Visit
+Browser Language: en-US,en;q=0.9
+Location Source: IP
+Location: Unknown
+Google Maps: https://www.google.com/maps?q=,
+=============================
+
+=============================
+Date & Time: 2025-08-16 17:09:22
+IP Address: ::1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+Request URL: /sony/
+Referrer: Direct Visit
+Browser Language: en-US,en;q=0.9
+Location Source: IP
+Location: Unknown
+Google Maps: https://www.google.com/maps?q=,
+=============================
+
+=============================
+Date & Time: 2025-08-18 15:01:12
+IP Address: 105.161.100.176
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
+Request URL: /sony/
+Referrer: Direct Visit
+Browser Language: en-US,en;q=0.9
+Location Source: IP
+Location: Nairobi, Nairobi County, Kenya
+Google Maps: https://www.google.com/maps?q=-1.2841,36.8155
+=============================
+
+=============================
+Date & Time: 2025-08-18 15:01:30
+IP Address: 105.161.100.176
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
+Request URL: /sony/?lat=-1.2812288&lon=36.8214016
+Referrer: http://localhost/sony/
+Browser Language: en-US,en;q=0.9
+Location Source: GPS
+Location: GPS Coordinates
+Google Maps: https://www.google.com/maps?q=-1.2812288,36.8214016
+=============================
+
+=============================
+Date & Time: 2025-08-18 15:01:30
+IP Address: 105.161.100.176
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
+Request URL: /sony/?lat=-1.2812288&lon=36.8214016
+Referrer: http://localhost/sony/
+Browser Language: en-US,en;q=0.9
+Location Source: GPS
+Location: GPS Coordinates
+Google Maps: https://www.google.com/maps?q=-1.2812288,36.8214016
+=============================
+
+=============================
+Date & Time: 2025-08-18 15:16:33
+IP Address: 105.161.100.176
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
+Request URL: /sony/
+Referrer: Direct Visit
+Browser Language: en-US,en;q=0.9
+Location Source: IP
+Location: Nairobi, Nairobi County, Kenya
+Google Maps: https://www.google.com/maps?q=-1.2841,36.8155
+=============================
+
+=============================
+Date & Time: 2025-08-18 15:16:38
+IP Address: 105.161.100.176
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
+Request URL: /sony/?lat=-1.2812288&lon=36.8214016
+Referrer: http://localhost/sony/
+Browser Language: en-US,en;q=0.9
+Location Source: GPS
+Location: GPS Coordinates
+Google Maps: https://www.google.com/maps?q=-1.2812288,36.8214016
+=============================
+
+=============================
+Date & Time: 2025-08-18 15:16:39
+IP Address: 105.161.100.176
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
+Request URL: /sony/?lat=-1.2812288&lon=36.8214016
+Referrer: http://localhost/sony/
+Browser Language: en-US,en;q=0.9
+Location Source: GPS
+Location: GPS Coordinates
+Google Maps: https://www.google.com/maps?q=-1.2812288,36.8214016
+=============================
+
+=============================
+Date & Time: 2025-08-18 15:47:02
+IP Address: 105.161.100.176
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
+Request URL: /sony/?lat=-1.2812288&lon=36.8214016
+Referrer: http://localhost/sony/
+Browser Language: en-US,en;q=0.9
+Location Source: GPS
+Location: GPS Coordinates
+Google Maps: https://www.google.com/maps?q=-1.2812288,36.8214016
+=============================
+
+=============================
+Date & Time: 2025-08-18 15:47:02
+IP Address: 105.161.100.176
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
+Request URL: /sony/?lat=-1.2812288&lon=36.8214016
+Referrer: http://localhost/sony/
+Browser Language: en-US,en;q=0.9
+Location Source: GPS
+Location: GPS Coordinates
+Google Maps: https://www.google.com/maps?q=-1.2812288,36.8214016
+=============================
+
+=============================
+Date & Time: 2025-08-18 15:47:06
+IP Address: 105.161.100.176
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
+Request URL: /sony/?lat=-1.2812288&lon=36.8214016
+Referrer: http://localhost/sony/
+Browser Language: en-US,en;q=0.9
+Location Source: GPS
+Location: GPS Coordinates
+Google Maps: https://www.google.com/maps?q=-1.2812288,36.8214016
+=============================
+
+=============================
+Date & Time: 2025-08-18 15:47:07
+IP Address: 105.161.100.176
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
+Request URL: /sony/?lat=-1.2812288&lon=36.8214016
+Referrer: http://localhost/sony/?lat=-1.2812288&lon=36.8214016
+Browser Language: en-US,en;q=0.9
+Location Source: GPS
+Location: GPS Coordinates
+Google Maps: https://www.google.com/maps?q=-1.2812288,36.8214016
+=============================
+
+=============================
+Date & Time: 2025-08-18 15:48:24
+IP Address: 105.161.100.176
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
+Request URL: /sony/?lat=-1.2812288&lon=36.8214016
+Referrer: http://localhost/sony/
+Browser Language: en-US,en;q=0.9
+Location Source: GPS
+Location: GPS Coordinates
+Google Maps: https://www.google.com/maps?q=-1.2812288,36.8214016
+=============================
+
+=============================
+Date & Time: 2025-08-18 15:48:26
+IP Address: 105.161.100.176
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
+Request URL: /sony/?lat=-1.2812288&lon=36.8214016
+Referrer: http://localhost/sony/
+Browser Language: en-US,en;q=0.9
+Location Source: GPS
+Location: GPS Coordinates
+Google Maps: https://www.google.com/maps?q=-1.2812288,36.8214016
+=============================
+
+=============================
+Date & Time: 2025-08-18 16:02:59
+IP Address: 105.161.100.176
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
+Request URL: /sony/?lat=-1.2812288&lon=36.8214016
+Referrer: http://localhost/sony/
+Browser Language: en-US,en;q=0.9
+Location Source: GPS
+Location: GPS Coordinates
+Google Maps: https://www.google.com/maps?q=-1.2812288,36.8214016
+=============================
+
+=============================
+Date & Time: 2025-08-18 16:03:02
+IP Address: 105.161.100.176
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
+Request URL: /sony/?lat=-1.2812288&lon=36.8214016
+Referrer: http://localhost/sony/
+Browser Language: en-US,en;q=0.9
+Location Source: GPS
+Location: GPS Coordinates
+Google Maps: https://www.google.com/maps?q=-1.2812288,36.8214016
+=============================
+
+=============================
+Date & Time: 2025-08-19 19:01:09
+IP Address: 105.160.65.216
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
+Request URL: /sony/
+Referrer: Direct Visit
+Browser Language: en-US,en;q=0.9
+Location Source: IP
+Location: Nairobi, Nairobi County, Kenya
+Google Maps: https://www.google.com/maps?q=-1.2841,36.8155
+=============================
+
+=============================
+Date & Time: 2025-08-19 19:01:17
+IP Address: 105.160.65.216
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
+Request URL: /sony/?lat=-1.2713984&lon=36.8345088
+Referrer: http://localhost/sony/
+Browser Language: en-US,en;q=0.9
+Location Source: GPS
+Location: GPS Coordinates
+Google Maps: https://www.google.com/maps?q=-1.2713984,36.8345088
+=============================
+
+=============================
+Date & Time: 2025-08-19 19:01:23
+IP Address: 105.160.65.216
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
+Request URL: /sony/?lat=-1.2713984&lon=36.8345088
+Referrer: http://localhost/sony/
+Browser Language: en-US,en;q=0.9
+Location Source: GPS
+Location: GPS Coordinates
+Google Maps: https://www.google.com/maps?q=-1.2713984,36.8345088
+=============================
+
+=============================
+Date & Time: 2025-08-19 19:01:28
+IP Address: 105.160.65.216
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
+Request URL: /sony/?lat=-1.2713984&lon=36.8345088
+Referrer: http://localhost/sony/?lat=-1.2713984&lon=36.8345088
+Browser Language: en-US,en;q=0.9
+Location Source: GPS
+Location: GPS Coordinates
+Google Maps: https://www.google.com/maps?q=-1.2713984,36.8345088
+=============================
+
+=============================
+Date & Time: 2025-08-19 21:24:52
+IP Address: 105.160.65.216
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
+Request URL: /sony/
+Referrer: Direct Visit
+Browser Language: en-US,en;q=0.9
+Location Source: IP
+Location: Nairobi, Nairobi County, Kenya
+Google Maps: https://www.google.com/maps?q=-1.2841,36.8155
+=============================
+
+=============================
+Date & Time: 2025-08-19 21:24:59
+IP Address: 105.160.65.216
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
+Request URL: /sony/?lat=-1.2713984&lon=36.8345088
+Referrer: http://localhost/sony/
+Browser Language: en-US,en;q=0.9
+Location Source: GPS
+Location: GPS Coordinates
+Google Maps: https://www.google.com/maps?q=-1.2713984,36.8345088
+=============================
+
+=============================
+Date & Time: 2025-08-19 21:24:59
+IP Address: 105.160.65.216
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
+Request URL: /sony/?lat=-1.2713984&lon=36.8345088
+Referrer: http://localhost/sony/
+Browser Language: en-US,en;q=0.9
+Location Source: GPS
+Location: GPS Coordinates
+Google Maps: https://www.google.com/maps?q=-1.2713984,36.8345088
+=============================
+
+=============================
+Date & Time: 2025-08-19 21:25:02
+IP Address: 105.160.65.216
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
+Request URL: /sony/?lat=-1.2713984&lon=36.8345088
+Referrer: http://localhost/sony/
+Browser Language: en-US,en;q=0.9
+Location Source: GPS
+Location: GPS Coordinates
+Google Maps: https://www.google.com/maps?q=-1.2713984,36.8345088
+=============================
+
+=============================
+Date & Time: 2025-08-19 21:48:38
+IP Address: ::1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
+Request URL: /sony/?lat=-1.2713984&lon=36.8345088
+Referrer: http://localhost/sony/
+Browser Language: en-US,en;q=0.9
+Location Source: IP
+Location: Unknown
+Google Maps: https://www.google.com/maps?q=,
+=============================
+
+=============================
+Date & Time: 2025-08-19 21:48:38
+IP Address: ::1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
+Request URL: /sony/?lat=-1.2713984&lon=36.8345088
+Referrer: http://localhost/sony/
+Browser Language: en-US,en;q=0.9
+Location Source: IP
+Location: Unknown
+Google Maps: https://www.google.com/maps?q=,
+=============================
+
+=============================
+Date & Time: 2025-08-20 15:27:15
+IP Address: 196.96.215.251
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
+Request URL: /sony/
+Referrer: Direct Visit
+Browser Language: en-US,en;q=0.9
+Location Source: IP
+Location: Nairobi, Nairobi County, Kenya
+Google Maps: https://www.google.com/maps?q=-1.2841,36.8155
+=============================
+
+=============================
+Date & Time: 2025-08-20 15:27:22
+IP Address: 196.96.215.251
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
+Request URL: /sony/?lat=-1.2845056&lon=36.8279552
+Referrer: http://localhost/sony/
+Browser Language: en-US,en;q=0.9
+Location Source: GPS
+Location: GPS Coordinates
+Google Maps: https://www.google.com/maps?q=-1.2845056,36.8279552
+=============================
+
+=============================
+Date & Time: 2025-08-20 15:27:22
+IP Address: 196.96.215.251
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
+Request URL: /sony/?lat=-1.2845056&lon=36.8279552
+Referrer: http://localhost/sony/
+Browser Language: en-US,en;q=0.9
+Location Source: GPS
+Location: GPS Coordinates
+Google Maps: https://www.google.com/maps?q=-1.2845056,36.8279552
+=============================
+
+=============================
+Date & Time: 2025-08-20 15:29:02
+IP Address: 196.96.215.251
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
+Request URL: /sony/?lat=-1.2845056&lon=36.8279552
+Referrer: http://localhost/sony/
+Browser Language: en-US,en;q=0.9
+Location Source: GPS
+Location: GPS Coordinates
+Google Maps: https://www.google.com/maps?q=-1.2845056,36.8279552
+=============================
+
+=============================
+Date & Time: 2025-08-20 15:29:05
+IP Address: 196.96.215.251
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
+Request URL: /sony/?lat=-1.2845056&lon=36.8279552
+Referrer: http://localhost/sony/
+Browser Language: en-US,en;q=0.9
+Location Source: GPS
+Location: GPS Coordinates
+Google Maps: https://www.google.com/maps?q=-1.2845056,36.8279552
+=============================
+
+=============================
+Date & Time: 2025-08-20 15:29:07
+IP Address: 196.96.215.251
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
+Request URL: /sony/?lat=-1.2845056&lon=36.8279552
+Referrer: http://localhost/sony/?lat=-1.2845056&lon=36.8279552
+Browser Language: en-US,en;q=0.9
+Location Source: GPS
+Location: GPS Coordinates
+Google Maps: https://www.google.com/maps?q=-1.2845056,36.8279552
+=============================
+

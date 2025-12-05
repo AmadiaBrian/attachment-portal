@@ -1,0 +1,15 @@
+User-agent: *
+
+# Allow all pages by default
+Allow: /
+
+# Block sensitive directories
+Disallow: /admin/
+Disallow: /includes/
+
+
+
+# Sitemap location
+Sitemap: https://sonysugar.kesug.com/sitemap.xml
+
+Sitemap: https://kenyaeduhub.kesug.com/sitemap.xml

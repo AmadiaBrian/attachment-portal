@@ -1,0 +1,20 @@
+# Turn off content negotiation that can break rewrites
+Options -MultiViews
+
+# Enable rewrite engine
+RewriteEngine On
+
+# If your app is in a subfolder, set the base (adjust if needed)
+RewriteBase /Sony/
+
+# 1) Internally rewrite extensionless URLs to .php if such a file exists
+#    Example: /admin_dashboard -> /admin_dashboard.php
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME}.php -f
+RewriteRule ^(.+)$ $1.php [L]
+
+# 2) OPTIONAL: Redirect .php URLs to extensionless (canonicalize)
+#    Uncomment these lines if you want /page.php to 301 redirect to /page
+#RewriteCond %{THE_REQUEST} \s/+(.+)\.php[\s?] [NC]
+#RewriteRule ^ %1 [R=301,L]

@@ -1,0 +1,696 @@
+/* ========================================
+   MASTERCLASS PROFESSIONAL LETTER STYLES
+   Sony Sugar Company - Confirmation Letters
+   Golden Premium Theme
+   ======================================== */
+
+/* ===== RESET AND BASE STYLES ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    line-height: 1.8;
+    color: #2c3e50;
+    background: 
+        radial-gradient(circle at 20% 80%, rgba(255, 215, 0, 0.1) 0%, transparent 50%),
+        radial-gradient(circle at 80% 20%, rgba(255, 193, 7, 0.1) 0%, transparent 50%),
+        radial-gradient(circle at 40% 40%, rgba(255, 215, 0, 0.05) 0%, transparent 50%),
+        linear-gradient(135deg, #f8f9fa 0%, #fff8e1 25%, #fff3c4 50%, #fff8e1 75%, #f8f9fa 100%);
+    min-height: 100vh;
+    padding: 20px;
+    font-size: 16px;
+    position: relative;
+}
+
+body::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: 
+        url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grain" width="100" height="100" patternUnits="userSpaceOnUse"><circle cx="25" cy="25" r="1" fill="%23FFD700" opacity="0.1"/><circle cx="75" cy="75" r="1" fill="%23FFC107" opacity="0.1"/><circle cx="50" cy="10" r="0.5" fill="%23FFD700" opacity="0.15"/><circle cx="10" cy="60" r="0.5" fill="%23FFC107" opacity="0.15"/><circle cx="90" cy="40" r="0.5" fill="%23FFD700" opacity="0.1"/></pattern></defs><rect width="100" height="100" fill="url(%23grain)"/></svg>');
+    pointer-events: none;
+    z-index: 1;
+}
+
+/* ===== PRINT STYLES ===== */
+@media print {
+    body {
+        background: white;
+        padding: 0;
+        font-size: 12pt;
+        margin: 0;
+    }
+    body::before {
+        display: none;
+    }
+    .no-print {
+        display: none !important;
+    }
+    .letter-container {
+        box-shadow: none;
+        margin: 0;
+        padding: 20px;
+        border-radius: 0;
+        background: 
+            linear-gradient(145deg, #FFD700 0%, #FFC107 25%, #FFD700 50%, #FFA000 75%, #FFD700 100%) !important;
+        border: 2px solid #FFD700 !important;
+        page-break-inside: avoid;
+        break-inside: avoid;
+        max-height: 100vh;
+        overflow: hidden;
+    }
+    .letter-container::before {
+        display: block !important;
+        background: linear-gradient(90deg, #FFD700, #FFC107, #FFD700, #FFA000, #FFD700) !important;
+    }
+    .letter-container::after {
+        display: none;
+    }
+    .header {
+        margin-bottom: 20px;
+    }
+    .logo {
+        max-width: 80px;
+        margin-bottom: 15px;
+    }
+    .company-name {
+        font-size: 24px;
+        color: #8B4513 !important;
+        -webkit-text-fill-color: #8B4513 !important;
+        text-shadow: none !important;
+    }
+    .company-address {
+        font-size: 12px;
+    }
+    .date {
+        margin-bottom: 20px;
+        font-size: 13px;
+        color: #8B4513 !important;
+    }
+    .recipient {
+        margin-bottom: 20px;
+        padding: 15px;
+        background: 
+            linear-gradient(135deg, rgba(255, 255, 255, 0.95) 0%, rgba(255, 248, 225, 0.9) 100%) !important;
+        border-left: 4px solid #8B4513 !important;
+        box-shadow: 0 2px 8px rgba(139, 69, 19, 0.1) !important;
+    }
+    .recipient strong {
+        font-size: 16px;
+        color: #8B4513 !important;
+    }
+    .recipient-info {
+        font-size: 12px;
+    }
+    .subject {
+        margin-bottom: 20px;
+        padding: 15px;
+        font-size: 18px;
+        background: 
+            linear-gradient(135deg, #8B4513 0%, #D2691E 25%, #FFD700 50%, #D2691E 75%, #8B4513 100%) !important;
+        color: white !important;
+        box-shadow: 0 4px 15px rgba(139, 69, 19, 0.2) !important;
+    }
+    .content {
+        margin-bottom: 20px;
+        font-size: 12px;
+        line-height: 1.6;
+    }
+    .content p {
+        margin-bottom: 10px;
+        text-indent: 15px;
+    }
+    .content ul {
+        margin: 10px 0;
+        padding-left: 20px;
+    }
+    .content li {
+        margin-bottom: 6px;
+        line-height: 1.4;
+    }
+    .content li::before {
+        left: -18px;
+        font-size: 12px;
+    }
+    .content strong {
+        color: #8B4513 !important;
+    }
+    .content h3 {
+        font-size: 14px;
+        margin: 15px 0 8px 0;
+    }
+    .signature {
+        margin-top: 20px;
+    }
+    .signature-line {
+        width: 200px;
+        border-bottom: 2px solid #FFD700 !important;
+    }
+    .signature-line::after {
+        background: linear-gradient(90deg, #FFD700, #FFC107, #FFD700) !important;
+    }
+    .signature-name {
+        font-size: 16px;
+        color: #8B4513 !important;
+    }
+    .signature-title {
+        font-size: 11px;
+    }
+    .watermark {
+        display: none;
+    }
+    .action-buttons {
+        display: none !important;
+    }
+    .decorative-corner {
+        display: none;
+    }
+    /* Force single page */
+    @page {
+        size: A4;
+        margin: 15mm;
+    }
+    /* Prevent page breaks */
+    .header, .date, .recipient, .subject, .content, .signature {
+        page-break-inside: avoid;
+        break-inside: avoid;
+    }
+}
+
+/* ===== CONTAINER AND LAYOUT ===== */
+.letter-container {
+    max-width: 850px;
+    margin: 0 auto;
+    background: 
+        linear-gradient(145deg, #FFD700 0%, #FFC107 25%, #FFD700 50%, #FFA000 75%, #FFD700 100%);
+    padding: 60px;
+    box-shadow: 
+        0 25px 50px rgba(255, 193, 7, 0.3),
+        0 15px 30px rgba(255, 215, 0, 0.2),
+        0 5px 15px rgba(0, 0, 0, 0.1);
+    border-radius: 20px;
+    position: relative;
+    overflow: hidden;
+    animation: fadeInUp 1s ease-out;
+    border: 2px solid rgba(255, 215, 0, 0.5);
+}
+
+.letter-container::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 8px;
+    background: linear-gradient(90deg, #FFD700, #FFC107, #FFD700, #FFA000, #FFD700);
+    border-radius: 20px 20px 0 0;
+}
+
+.letter-container::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: 
+        radial-gradient(circle at 10% 20%, rgba(255, 215, 0, 0.03) 0%, transparent 50%),
+        radial-gradient(circle at 90% 80%, rgba(255, 193, 7, 0.03) 0%, transparent 50%);
+    pointer-events: none;
+    z-index: 1;
+}
+
+/* ===== HEADER SECTION ===== */
+.header {
+    text-align: center;
+    margin-bottom: 50px;
+    position: relative;
+    z-index: 2;
+}
+
+.logo {
+    max-width: 120px;
+    height: auto;
+    margin-bottom: 25px;
+    filter: drop-shadow(0 4px 12px rgba(255, 193, 7, 0.3));
+    transition: transform 0.3s ease;
+}
+
+.logo:hover {
+    transform: scale(1.05);
+}
+
+.company-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 36px;
+    font-weight: 600;
+    color: #8B4513;
+    margin-bottom: 8px;
+    letter-spacing: 2px;
+    text-shadow: 0 2px 4px rgba(139, 69, 19, 0.1);
+    background: linear-gradient(135deg, #8B4513, #D2691E, #8B4513);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.company-address {
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    color: #6c757d;
+    line-height: 1.6;
+    font-weight: 400;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+.company-address strong {
+    color: #8B4513;
+    font-weight: 600;
+}
+
+/* ===== DATE SECTION ===== */
+.date {
+    text-align: right;
+    margin-bottom: 40px;
+    font-size: 15px;
+    color: #8B4513;
+    font-weight: 500;
+    border-bottom: 2px solid rgba(255, 193, 7, 0.3);
+    padding-bottom: 15px;
+    position: relative;
+    z-index: 2;
+}
+
+/* ===== RECIPIENT SECTION ===== */
+.recipient {
+    margin-bottom: 40px;
+    padding: 30px;
+    background: 
+        linear-gradient(135deg, rgba(255, 255, 255, 0.9) 0%, rgba(255, 248, 225, 0.8) 100%);
+    border-left: 4px solid #8B4513;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(139, 69, 19, 0.2);
+    position: relative;
+    z-index: 2;
+}
+
+.recipient strong {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 20px;
+    color: #8B4513;
+    font-weight: 600;
+    display: block;
+    margin-bottom: 8px;
+}
+
+.recipient-info {
+    font-family: 'Inter', sans-serif;
+    color: #6c757d;
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+/* ===== SUBJECT SECTION ===== */
+.subject {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 30px;
+    text-align: center;
+    color: #ffffff;
+    padding: 25px;
+    background: 
+        linear-gradient(135deg, #8B4513 0%, #D2691E 25%, #FFD700 50%, #D2691E 75%, #8B4513 100%);
+    border-radius: 12px;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    letter-spacing: 1px;
+    box-shadow: 0 8px 25px rgba(139, 69, 19, 0.3);
+    position: relative;
+    z-index: 2;
+}
+
+/* ===== CONTENT SECTION ===== */
+.content {
+    text-align: justify;
+    margin-bottom: 40px;
+    font-size: 16px;
+    line-height: 1.9;
+    position: relative;
+    z-index: 2;
+}
+
+.content p {
+    margin-bottom: 20px;
+    text-indent: 25px;
+    font-family: 'Inter', sans-serif;
+}
+
+.content ul {
+    margin: 20px 0;
+    padding-left: 30px;
+}
+
+.content li {
+    margin-bottom: 12px;
+    position: relative;
+    line-height: 1.7;
+    font-family: 'Inter', sans-serif;
+}
+
+.content li::before {
+    content: '✦';
+    color: #FFD700;
+    font-weight: bold;
+    position: absolute;
+    left: -25px;
+    font-size: 16px;
+    text-shadow: 0 1px 2px rgba(255, 193, 7, 0.3);
+}
+
+.content strong {
+    color: #8B4513;
+    font-weight: 600;
+    font-family: 'Inter', sans-serif;
+}
+
+.content h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 20px;
+    font-weight: 600;
+    color: #8B4513;
+    margin: 25px 0 15px 0;
+    border-bottom: 2px solid rgba(255, 193, 7, 0.3);
+    padding-bottom: 8px;
+}
+
+/* ===== SIGNATURE SECTION ===== */
+.signature {
+    margin-top: 60px;
+    text-align: left;
+    position: relative;
+    z-index: 2;
+}
+
+.signature-line {
+    border-bottom: 3px solid #FFD700;
+    width: 280px;
+    margin-bottom: 15px;
+    position: relative;
+}
+
+.signature-line::after {
+    content: '';
+    position: absolute;
+    bottom: -3px;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background: linear-gradient(90deg, #FFD700, #FFC107, #FFD700);
+}
+
+.signature-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 20px;
+    font-weight: 600;
+    color: #8B4513;
+    margin-bottom: 8px;
+}
+
+.signature-title {
+    font-family: 'Inter', sans-serif;
+    font-size: 13px;
+    color: #6c757d;
+    font-weight: 500;
+    line-height: 1.4;
+}
+
+/* ===== ACTION BUTTONS ===== */
+.action-buttons {
+    text-align: center;
+    margin-bottom: 30px;
+    padding: 25px;
+    background: 
+        linear-gradient(135deg, rgba(255, 255, 255, 0.95) 0%, rgba(255, 248, 225, 0.9) 100%);
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 8px 25px rgba(139, 69, 19, 0.2);
+    border: 2px solid rgba(139, 69, 19, 0.3);
+    position: relative;
+    z-index: 2;
+}
+
+.print-btn {
+    background: 
+        linear-gradient(135deg, #8B4513 0%, #D2691E 25%, #FFD700 50%, #D2691E 75%, #8B4513 100%);
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 10px;
+    cursor: pointer;
+    margin: 0 10px;
+    font-weight: 600;
+    font-size: 14px;
+    font-family: 'Inter', sans-serif;
+    transition: all 0.3s ease;
+    box-shadow: 0 6px 20px rgba(139, 69, 19, 0.3);
+}
+
+.print-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(139, 69, 19, 0.4);
+}
+
+.close-btn {
+    background: 
+        linear-gradient(135deg, #6c757d 0%, #adb5bd 50%, #6c757d 100%);
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 10px;
+    cursor: pointer;
+    margin: 0 10px;
+    font-weight: 600;
+    font-size: 14px;
+    font-family: 'Inter', sans-serif;
+    transition: all 0.3s ease;
+    box-shadow: 0 6px 20px rgba(108, 117, 125, 0.3);
+}
+
+.close-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(108, 117, 125, 0.4);
+}
+
+/* ===== WATERMARK ===== */
+.watermark {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) rotate(-45deg);
+    font-size: 140px;
+    color: rgba(255, 215, 0, 0.03);
+    font-weight: 900;
+    pointer-events: none;
+    z-index: 1;
+    font-family: 'Cormorant Garamond', serif;
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+@media (max-width: 768px) {
+    body {
+        padding: 10px;
+    }
+    
+    .letter-container {
+        padding: 30px 20px;
+        margin: 10px;
+    }
+    
+    .company-name {
+        font-size: 28px;
+    }
+    
+    .subject {
+        font-size: 18px;
+        padding: 20px;
+    }
+    
+    .content {
+        font-size: 15px;
+    }
+    
+    .signature-line {
+        width: 220px;
+    }
+    
+    .action-buttons {
+        padding: 20px;
+    }
+    
+    .print-btn, .close-btn {
+        padding: 12px 24px;
+        font-size: 13px;
+        margin: 5px;
+    }
+}
+
+@media (max-width: 480px) {
+    .letter-container {
+        padding: 20px 15px;
+    }
+    
+    .company-name {
+        font-size: 24px;
+    }
+    
+    .subject {
+        font-size: 16px;
+        padding: 15px;
+    }
+    
+    .content {
+        font-size: 14px;
+    }
+    
+    .recipient {
+        padding: 20px;
+    }
+}
+
+/* ===== ANIMATIONS ===== */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes shimmer {
+    0% {
+        background-position: -200% 0;
+    }
+    100% {
+        background-position: 200% 0;
+    }
+}
+
+/* ===== FOCUS STATES ===== */
+.print-btn:focus, .close-btn:focus {
+    outline: 3px solid rgba(255, 215, 0, 0.5);
+    outline-offset: 2px;
+}
+
+/* ===== UTILITY CLASSES ===== */
+.text-center { text-align: center; }
+.text-right { text-align: right; }
+.text-left { text-align: left; }
+.mb-20 { margin-bottom: 20px; }
+.mb-30 { margin-bottom: 30px; }
+.mt-20 { margin-top: 20px; }
+.mt-30 { margin-top: 30px; }
+.p-20 { padding: 20px; }
+.p-30 { padding: 30px; }
+
+/* ===== CSS VARIABLES ===== */
+:root {
+    --primary-color: #8B4513;
+    --secondary-color: #D2691E;
+    --accent-color: #FFD700;
+    --accent-light: #FFC107;
+    --accent-dark: #FFA000;
+    --text-primary: #2c3e50;
+    --text-secondary: #6c757d;
+    --bg-light: #fff8e1;
+    --bg-lighter: #fff3c4;
+}
+
+/* ===== DECORATIVE ELEMENTS ===== */
+.decorative-corner {
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    border: 2px solid rgba(255, 215, 0, 0.3);
+}
+
+.decorative-corner.top-left {
+    top: 20px;
+    left: 20px;
+    border-right: none;
+    border-bottom: none;
+}
+
+.decorative-corner.top-right {
+    top: 20px;
+    right: 20px;
+    border-left: none;
+    border-bottom: none;
+}
+
+.decorative-corner.bottom-left {
+    bottom: 20px;
+    left: 20px;
+    border-right: none;
+    border-top: none;
+}
+
+.decorative-corner.bottom-right {
+    bottom: 20px;
+    right: 20px;
+    border-left: none;
+    border-top: none;
+}
+
+/* ===== ACCESSIBILITY ===== */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+@media (prefers-contrast: high) {
+    .letter-container {
+        border: 2px solid #8B4513;
+    }
+    
+    .subject {
+        background: #8B4513;
+    }
+    
+    .content strong {
+        color: #000;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    body {
+        background: #1a1a1a;
+        color: #ffffff;
+    }
+    
+    .letter-container {
+        background: #2d2d2d;
+        color: #ffffff;
+    }
+    
+    .recipient {
+        background: #3d3d3d;
+    }
+    
+    .content strong {
+        color: #FFD700;
+    }
+} 

@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Text Translator</title>
+  <style>
+    body { 
+      font-family: Arial, sans-serif; 
+      padding: 20px; 
+      max-width: 800px; 
+      margin: 0 auto; 
+      line-height: 1.6;
+    }
+    
+    .container {
+      display: flex;
+      gap: 20px;
+      margin-top: 20px;
+    }
+    
+    .text-box {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+    
+    textarea {
+      width: 100%;
+      height: 200px;
+      padding: 10px;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+      resize: none;
+      font-family: inherit;
+      font-size: 14px;
+      margin-bottom: 10px;
+    }
+    
+    button {
+      background-color: #4CAF50;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      text-align: center;
+      text-decoration: none;
+      display: inline-block;
+      font-size: 16px;
+      margin: 10px 0;
+      cursor: pointer;
+      border-radius: 4px;
+    }
+    
+    button:hover {
+      background-color: #45a049;
+    }
+    
+    .language-selector {
+      margin: 20px 0;
+    }
+    
+    .translation-result {
+      margin-top: 20px;
+      padding: 15px;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+      min-height: 180px;
+      background-color: #f9f9f9;
+    }
+  </style>
+</head>
+<body>
+  <h1>Text Translator</h1>
+  
+  <div id="google_translate_element" class="language-selector"></div>
+  
+  <div class="container">
+    <div class="text-box">
+      <h3>Enter text to translate:</h3>
+      <textarea id="sourceText" placeholder="Type or paste your text here..."></textarea>
+      <button onclick="translateText()">Translate</button>
+    </div>
+    
+    <div class="text-box">
+      <h3>Translation:</h3>
+      <div id="translationResult" class="translation-result">
+        Translated text will appear here...
+      </div>
+    </div>
+  </div>
+
+  <script type="text/javascript">
+    let googleTranslate;
+    
+    function googleTranslateElementInit() {
+      googleTranslate = new google.translate.TranslateElement(
+        { 
+          pageLanguage: 'en',
+          autoDisplay: false
+        },
+        'google_translate_element'
+      );
+      
+      // Hide Google branding
+      document.addEventListener('DOMContentLoaded', function() {
+        setInterval(function() {
+          const el = document.querySelector('.goog-logo-link');
+          if (el) el.style.display = 'none';
+          const frame = document.querySelector('.goog-te-banner-frame');
+          if (frame) frame.style.display = 'none';
+        }, 1000);
+      });
+    }
+    
+    function translateText() {
+      const sourceText = document.getElementById('sourceText').value;
+      const targetLanguage = document.querySelector('.goog-te-combo').value;
+      
+      if (!sourceText.trim()) {
+        alert('Please enter some text to translate');
+        return;
+      }
+      
+      const translationResult = document.getElementById('translationResult');
+      translationResult.textContent = 'Translating...';
+      
+      // Use Google Translate API
+      const url = `https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&tl=${targetLanguage}&dt=t&q=${encodeURIComponent(sourceText)}`;
+      
+      fetch(url)
+        .then(response => response.json())
+        .then(data => {
+          let translatedText = '';
+          data[0].forEach(item => {
+            if (item[0]) {
+              translatedText += item[0];
+            }
+          });
+          translationResult.textContent = translatedText || 'No translation available';
+        })
+        .catch(error => {
+          console.error('Translation error:', error);
+          translationResult.textContent = 'Error: Could not translate the text. Please try again.';
+        });
+    }
+    
+    // Allow Enter key to trigger translation
+    document.getElementById('sourceText').addEventListener('keydown', function(e) {
+      if (e.key === 'Enter' && e.ctrlKey) {
+        e.preventDefault();
+        translateText();
+      }
+    });
+  </script>
+  
+  <script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+</body>
+</html>

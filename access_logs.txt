@@ -1,0 +1,2 @@
+[2025-11-05 15:24:22] ::1 - Admin panel accessed
+[2025-11-05 15:26:41] ::1 - Admin panel accessed

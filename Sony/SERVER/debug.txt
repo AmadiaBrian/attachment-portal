@@ -1,0 +1,6 @@
+Array
+(
+    [email] => otienobrian029@gmail.com
+    [password] => 70007000
+    [login] => 
+)
